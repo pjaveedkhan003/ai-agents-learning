@@ -1,8 +1,6 @@
-Runs Windows inside a Docker container
-Automatic download and hands-free installation
-Supports modern and legacy Windows releases
-Near-native performance with KVM acceleration
-Customizable CPU, memory, and storage allocation
-Dynamic memory allocation with memory ballooning
-USB passthrough and host folder sharing
-Supports NAT, user-mode, macvlan, and macvtap networking
+STEP-1: LAUCN AN EC2 INSTANCE WITH SEPARATE SECURITY GROUP (8080)
+STEP-2: GO TO JENKINS.IO AND COPY PASTE THOSE 2 LINKS
+STEP-3: INSTALL JAVA
+STEP-4: INSTALL JENKINS
+STEP-5: START THE JENKINS 
+i
